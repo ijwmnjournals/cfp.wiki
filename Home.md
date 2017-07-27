@@ -1,5 +1,5 @@
 # International Journal of Wireless & Mobile Networks (IJWMN)<br>
-# ISSN:0975-3834 [Online];  0975-4679 [Print]<br>
+ISSN:0975-3834 [Online];  0975-4679 [Print]<br>
 # http://airccse.org/journal/ijwmn.html<br>
 
 <div id="left">
