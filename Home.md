@@ -1,3 +1,9 @@
+                      <h3>International Journal of Wireless & Mobile Networks (IJWMN)</h3>
+
+				<h3>ISSN:0975-3834 [Online];  0975-4679 [Print]</h3>
+
+				  <h3>http://airccse.org/journal/ijwmn.html</h3>
+
 <div id="left">
 <h2>Scope & Topics</h2>
 <p align="justify">The <b>International Journal of Wireless & Mobile Networks (IJWMN)</b> is a bi monthly open access peer-reviewed journal that publishes articles which contribute new results in all areas of <b>Wireless & Mobile Networks.</b> The journal focuses on all technical and practical aspects of <b>Wireless & Mobile Networks.</b> The goal of this journal is to bring together researchers and practitioners from academia and industry to focus on advanced wireless & mobile networking concepts and establishing new collaborations in these areas.<br /><br />
